@@ -32,16 +32,17 @@ with open("input.txt") as ifile:
     line="".join([x.strip() for x in ifile.readlines()])
     print(line)
 
-len_line=len(line)
+len_line=len(line.strip())
 pattern=[]
 count=0
 for letter in line:
     count+=1
+    print(count)
     if letter=="?":
         pattern+=["."]
     else:
         pattern+=["[?"+letter+"]"]
-    testpattern=(pattern*((len_line//count)+1))[:len(line)-1]
-    if re.match("".join(testpattern),line):
+    testpattern=(pattern*((len_line//count)+1))[:len(line)]
+    if re.match("^"+"".join(testpattern),line):
         print(count, "".join(testpattern))
         break
