@@ -1,0 +1,1143 @@
+digraph { rankdir="LR"; rank=same;
+WQCMSM->{NNQCB,RGMBC}
+NTH->{CBWSMJ,HW}
+VT->{HHHMR,KTQRMS}
+PRFKC->NFSTTK [comment="-295,-90"]
+NFSTTK->PRFKC [comment="295,90"]
+MFVDKH->PT [comment="+351,+34"]
+PT->MFVDKH [comment="-351,-34"]
+NRN->JCH [comment="-199,+404"]
+JCH->NRN [comment="199,-404"]
+VT->{TGKVQ,HHHMR}
+WJWM->{RVD,BNW}
+WBJT->SHHVBK [comment="-2,-19"]
+SHHVBK->WBJT [comment="2,19"]
+GSKJ->RCG [comment="-117,+2"]
+RCG->GSKJ [comment="117,-2"]
+GGTBK->{KQV,PGTMP}
+SWJM->{GB,CCRKV}
+FQ->{GFFCSH,RRDTSV}
+SWCRSJ->TRVHPJ [comment="+31,-267"]
+TRVHPJ->SWCRSJ [comment="-31,267"]
+SN->QPWC [comment="+7,+31"]
+QPWC->SN [comment="-7,-31"]
+RC->SG [comment="+98,-233"]
+SG->RC [comment="-98,233"]
+TPJGC->{PSFDV,DFNQ}
+MKCK->KRVMKN [comment="+217,+70"]
+KRVMKN->MKCK [comment="-217,-70"]
+SN->RFP [comment="+7,+31"]
+RFP->SN [comment="-7,-31"]
+GM->"[11599, 16553]"
+BDN->HQBTTN [comment="+54,+267"]
+HQBTTN->BDN [comment="-54,-267"]
+WD->"[10573, 17562]"
+FDR->{NGWG,ST}
+DSBJB->{FVMVWS,MSCR}
+QR->"[15445, 16466]"
+DWC->KS [comment="-12,-80"]
+KS->DWC [comment="12,80"]
+HHNHMG->WVM [comment="+153,+47"]
+WVM->HHNHMG [comment="-153,-47"]
+TKKTGS->CGPFBP [comment="+144,+1"]
+CGPFBP->TKKTGS [comment="-144,-1"]
+HNQMF->{PW,GD}
+CG->{WTGJ,RNVGTT}
+DWPT->{TCC,WSK}
+MFBJ->{QN,KHFFPW}
+DGG->MQWPT [comment="-126,+140"]
+MQWPT->DGG [comment="126,-140"]
+QBPKBW->NPC [comment="+321,-322"]
+NPC->QBPKBW [comment="-321,322"]
+TBVPGS->GQMHC [comment="-102,-17"]
+GQMHC->TBVPGS [comment="102,17"]
+PMWMFS->{J,JVNM}
+JPT->QVT [comment="+1,-186"]
+QVT->JPT [comment="-1,186"]
+DCC->FT [comment="-57,-155"]
+FT->DCC [comment="57,155"]
+FBK->"[11658, 16861]"
+FR->TT [comment="+107,-5"]
+TT->FR [comment="-107,5"]
+TFGP->HK [comment="+261,-1"]
+HK->TFGP [comment="-261,1"]
+SJNK->{SC,BKRGMD}
+JRS->THTNN [comment="-84,+37"]
+THTNN->JRS [comment="84,-37"]
+MVSSFK->PVB [comment="+202,-287"]
+PVB->MVSSFK [comment="-202,287"]
+WKCH->TRVHPJ [comment="-258,-132"]
+TRVHPJ->WKCH [comment="258,132"]
+PDRQ->KCMB [comment="-126,+6"]
+KCMB->PDRQ [comment="126,-6"]
+HRKMJB->{RRDTSV,GFFCSH}
+WFJRB->CQJW [comment="-7,+115"]
+CQJW->WFJRB [comment="7,-115"]
+GSFV->"[11291, 17816]"
+VWB->"[13660, 18113]"
+GR->HMTJTV [comment="-181,-113"]
+HMTJTV->GR [comment="181,113"]
+TQCSHQ->{TN,CDGH}
+KJ->{ND,QMFGTB}
+RD->{SBK,CMFP}
+KNGBF->"[13956, 17264]"
+JNHB->{VMN,SPWRRC}
+NB->{NK,DDS}
+VGT->HRRNF [comment="+269,+73"]
+HRRNF->VGT [comment="-269,-73"]
+SHQRSW->QPTWMG [comment="+38,+112"]
+QPTWMG->SHQRSW [comment="-38,-112"]
+DPFHG->"[14923, 16563]"
+BVNQ->"[11158, 16932]"
+GVT->{GNH,RNSW}
+KF->TBVPGS [comment="-128,+139"]
+TBVPGS->KF [comment="128,-139"]
+HRPJT->"[10531, 18264]"
+CK->BPN [comment="+64,-63"]
+BPN->CK [comment="-64,63"]
+DFQ->{KRHN,FQWVD}
+WV->SNHHQ [comment="-48,-83"]
+SNHHQ->WV [comment="48,83"]
+KF->HBN [comment="-128,+139"]
+HBN->KF [comment="128,-139"]
+NVP->{QJM,QFSRVQ}
+TJTQ->DPNJG [comment="-175,+255"]
+DPNJG->TJTQ [comment="175,-255"]
+WPRFFK->{JGTKM,RCFQ}
+RMPKGV->RKWPT [comment="+28,+161"]
+RKWPT->RMPKGV [comment="-28,-161"]
+GK->{QBV,KC}
+BKQQ->KPBJW [comment="+52,+153"]
+KPBJW->BKQQ [comment="-52,-153"]
+TDNWJG->QJCC [comment="-365,-17"]
+QJCC->TDNWJG [comment="365,17"]
+JKHQDT->"[13770, 18386]"
+SWS->WTTQ [comment="-48,-134"]
+WTTQ->SWS [comment="48,134"]
+VRC->VFBRFT [comment="-209,+111"]
+VFBRFT->VRC [comment="209,-111"]
+VDR->TVJ [comment="-81,-61"]
+TVJ->VDR [comment="81,61"]
+MGCDKV->{JBG,DCT}
+TCKH->"[13845, 18526]"
+DCT->{R,GGHPG}
+RD->{FND,FFJV}
+VDHCQ->TNT [comment="-49,+105"]
+TNT->VDHCQ [comment="49,-105"]
+VNV->FSJFHM [comment="-58,+188"]
+FSJFHM->VNV [comment="58,-188"]
+DWC->SR [comment="-12,-80"]
+SR->DWC [comment="12,80"]
+NSFHR->SMPK [comment="-2,-255"]
+SMPK->NSFHR [comment="2,255"]
+VQNCJG->{VMN,SPWRRC}
+JGG->"[11666, 17722]"
+TF->SVJBD [comment="+103,+225"]
+SVJBD->TF [comment="-103,-225"]
+TTNSFW->"[10546, 17776]"
+PKBH->CW [comment="+205,-77"]
+CW->PKBH [comment="-205,77"]
+JRGN->CFFF [comment="-266,-225"]
+CFFF->JRGN [comment="266,225"]
+PDM->KKSRRR [comment="-334,-65"]
+KKSRRR->PDM [comment="334,65"]
+QCHD->CW [comment="+205,-77"]
+CW->QCHD [comment="-205,77"]
+KCT->{PF,QGT}
+JGTKM->SGG [comment="-141,+102"]
+SGG->JGTKM [comment="141,-102"]
+NFBTQW->{NWWJHC,RC}
+WHCM->VVRCK [comment="-82,+152"]
+VVRCK->WHCM [comment="82,-152"]
+QDM->"[13518, 18516]"
+PRMC->FSGBGR [comment="+49,-285"]
+FSGBGR->PRMC [comment="-49,285"]
+NPC->{WNQD,GJCJMN}
+SCJDHP->NPNC [comment="-191,-32"]
+NPNC->SCJDHP [comment="191,32"]
+GCJRH->"[11798, 16518]"
+KKND->MNMCCR [comment="-115,+147"]
+MNMCCR->KKND [comment="115,-147"]
+JPMW->KHK [comment="-52,-153"]
+KHK->JPMW [comment="52,153"]
+BVW->{WFK,NKSTF}
+FQ->{VK,QGRGCK}
+MCCQ->{RKWPT,BKCT}
+RTQVVC->{JNR,MTCDV}
+FHBNSC->{MTCDV,DGPHVF}
+VW->{VWHHCC,CGDS}
+CH->{PND,PWNJ}
+KPRGG->{VH,FVDHPN}
+GRDFM->DWFTQ [comment="-140,+181"]
+DWFTQ->GRDFM [comment="140,-181"]
+DP->{DGD,NTP}
+JFW->{CRP,KTTDT}
+WPRFFK->FWFC [comment="-109,-116"]
+FWFC->WPRFFK [comment="109,116"]
+HJHP->"[10989, 17645]"
+WBS->WM [comment="+184,+384"]
+WM->WBS [comment="-184,-384"]
+CHKBM->{NJ,RPT}
+CH->{KQJ,PWNJ}
+RJW->{CHP,GMCPH}
+PMJRPW->{DGPHVF,SKMVV}
+RGWKW->KDMQ [comment="-73,+131"]
+KDMQ->RGWKW [comment="73,-131"]
+CGST->{V,KR}
+PJTM->QWJTSD [comment="-108,+70"]
+QWJTSD->PJTM [comment="108,-70"]
+GJCJMN->KRHN [comment="+55,+213"]
+KRHN->GJCJMN [comment="-55,-213"]
+HB->DFNQ [comment="-107,-137"]
+DFNQ->HB [comment="107,137"]
+BVW->{MBQN,WFK}
+HPFHSR->{VGD,WVM}
+GW->{RPTJ,FVSMQK}
+FP->{SHD,TJK}
+GQD->"[11159, 17797]"
+VJTQSG->{QPWWP,DDT}
+GMV->VQSRGP [comment="+95,-198"]
+VQSRGP->GMV [comment="-95,198"]
+QPHP->{PF,DDH}
+BCNQ->"[13261, 17936]"
+QBFFWB->{SWBQF,MBJWC}
+DFQ->"[14093, 16480]"
+SCGWTD->{GCNTP,QDRTQW}
+KPP->KFGQG [comment="+390,+226"]
+KFGQG->KPP [comment="-390,-226"]
+WKSHFM->DBCHG [comment="-46,-67"]
+DBCHG->WKSHFM [comment="46,67"]
+FDR->VQGP [comment="+204,+93"]
+VQGP->FDR [comment="-204,-93"]
+VS->{WSK,FP}
+MDBQPQ->{JRCF,JCNWMK}
+RQGSKB->{MCKRP,SMRTR}
+DGJ->KTMFC [comment="+188,+176"]
+KTMFC->DGJ [comment="-188,-176"]
+FHMFMN->{FGCNC,KKMVRS}
+PQHBTF->"[13687, 17791]"
+QSVKJN->RMTV [comment="-349,+283"]
+RMTV->QSVKJN [comment="349,-283"]
+THD->HWH [comment="-53,-78"]
+HWH->THD [comment="53,78"]
+WMS->"[11704, 18158]"
+WBRKM->{MBPK,TP}
+JBHMV->"[11936, 17671]"
+KV->QSFHT [comment="-163,+241"]
+QSFHT->KV [comment="163,-241"]
+CRP->"[11573, 17083]"
+KHW->{RMPKGV,NFMBH}
+SGCQRD->{FPBMP,QJM}
+BS->{GGT,WHP}
+KBGDCP->{VFBRFT,CTC}
+HJMD->JCVNMN [comment="-48,-281"]
+JCVNMN->HJMD [comment="48,281"]
+QDK->GFQ [comment="+216,-433"]
+GFQ->QDK [comment="-216,433"]
+TTBDG->VRVV [comment="+61,-156"]
+VRVV->TTBDG [comment="-61,156"]
+PMRG->{WPD,NTH}
+MJSQ->DW [comment="+193,-44"]
+DW->MJSQ [comment="-193,44"]
+JR->{HMTKP,RJW}
+HDTHN->{QRJNQT,PB}
+PKNDF->{HDNGNJ,DWFTQ}
+VBVVV->TMB [comment="-100,+151"]
+TMB->VBVVV [comment="100,-151"]
+WQFR->"[13690, 18091]"
+CQ->"[14029, 16884]"
+CCRKV->VVRH [comment="+162,+154"]
+VVRH->CCRKV [comment="-162,-154"]
+RGMBC->{GS,GSKJ}
+PH->BDNBH [comment="+28,-90"]
+BDNBH->PH [comment="-28,90"]
+WCTPK->{JMBSD,NPNC}
+PVD->WKGRVQ [comment="-148,-326"]
+WKGRVQ->PVD [comment="148,326"]
+WSMQS->{VTSQB,WFJRB}
+PKDK->"[14537, 16515]"
+DWDFSQ->{FPFKN,QM}
+QM->HJHP [comment="+89,-14"]
+HJHP->QM [comment="-89,14"]
+KGSD->{CQRQV,HFFDTG}
+SHOVEL->PMWMFS [comment="+134,+169"]
+PMWMFS->SHOVEL [comment="-134,-169"]
+JB->{JCNWMK,PND}
+BSRMCD->"[11276, 17636]"
+KSBTV->BNNNKH [comment="-159,-59"]
+BNNNKH->KSBTV [comment="159,59"]
+KR->{WGVQCF,GHVJSN}
+JWW->{SCJ,JJNCH}
+NBW->{HPFHSR,QPTWMG}
+TJTMR->PBVKTC [comment="+2,+19"]
+PBVKTC->TJTMR [comment="-2,-19"]
+MFVTW->BM [comment="+48,+83"]
+BM->MFVTW [comment="-48,-83"]
+FMW->PGWN [comment="+32,+147"]
+PGWN->FMW [comment="-32,-147"]
+HQMRPC->{TTBDG,WMQVB}
+WTHR->{MT,KQJ}
+KDNP->T [comment="-94,-61"]
+T->KDNP [comment="94,61"]
+VQ->TG [comment="+269,-54"]
+TG->VQ [comment="-269,54"]
+NCNGFD->"[13894, 17915]"
+HDFDRQ->JJ [comment="+249,-53"]
+JJ->HDFDRQ [comment="-249,53"]
+CMKW->RCFQ [comment="+141,-102"]
+RCFQ->CMKW [comment="-141,102"]
+VWB->CCPTD [comment="+60,-12"]
+CCPTD->VWB [comment="-60,12"]
+SWKT->{WMS,BSRMCD}
+MSQ->GS [comment="+117,-2"]
+GS->MSQ [comment="-117,2"]
+VTSQB->{MKFN,BJ}
+WWR->{HQMRPC,WSJCK}
+BBGJQ->GWWR [comment="-131,+194"]
+GWWR->BBGJQ [comment="131,-194"]
+FHGDGQ->"[14298, 16977]"
+GVT->WGS [comment="+90,-155"]
+WGS->GVT [comment="-90,155"]
+CK->{TCC,WSK}
+PFW->"[13402, 17800]"
+KK->{CGPFBP,GGGC}
+GFT->DKDRRG [comment="-82,+226"]
+DKDRRG->GFT [comment="82,-226"]
+GV->{VBTSNN,JGG}
+NKGM->PWDJB [comment="+55,-163"]
+PWDJB->NKGM [comment="-55,163"]
+DC->SKNJKT [comment="-75,+31"]
+SKNJKT->DC [comment="75,-31"]
+NFBTQW->QSQWHM [comment="-2,-142"]
+QSQWHM->NFBTQW [comment="2,142"]
+FBGTBK->JS [comment="+176,+176"]
+JS->FBGTBK [comment="-176,-176"]
+RGJNC->VTFHDT [comment="-16,-115"]
+VTFHDT->RGJNC [comment="16,115"]
+KCBS->PKDK [comment="+404,+138"]
+PKDK->KCBS [comment="-404,-138"]
+HP->PVB [comment="-112,-89"]
+PVB->HP [comment="112,89"]
+MM->QW [comment="+188,-127"]
+QW->MM [comment="-188,127"]
+CMPPM->{KBSCF,FMQJNT}
+NWH->DQ [comment="-295,-3"]
+DQ->NWH [comment="295,3"]
+M->{WGRR,WHSSM}
+BFPT->QKFH [comment="-73,+54"]
+QKFH->BFPT [comment="73,-54"]
+QTRKN->{QMDNW,NFSTTK}
+JC->BRMS [comment="-395,+138"]
+BRMS->JC [comment="395,-138"]
+PKNDF->{MM,PH}
+WPNBRF->{GDNW,PBT}
+PKMFJ->{GDNW,PBT}
+RK->{TSVKN,VVRH}
+FMSQJW->VCR [comment="-115,-297"]
+VCR->FMSQJW [comment="115,297"]
+GSGGKJ->{FFJFP,GRDFM}
+NN->{TTW,KNDGQ}
+JSR->{DFQ,JNBVTS}
+JT->"[13105, 17200]"
+TDQTH->{NVJ,JJ}
+SPBTH->{VM,FQNQ}
+WW->BPMR [comment="-215,-221"]
+BPMR->WW [comment="215,221"]
+BKRGMD->HNDTKG [comment="+66,+79"]
+HNDTKG->BKRGMD [comment="-66,-79"]
+TBD->{RGWKW,CVGJC}
+QSFHT->{VGT,VRC}
+SWHPC->MB [comment="-71,-13"]
+MB->SWHPC [comment="71,13"]
+HMTKP->RNNNQ [comment="-5,-52"]
+RNNNQ->HMTKP [comment="5,52"]
+FCDQC->GHQTNH [comment="+226,+90"]
+GHQTNH->FCDQC [comment="-226,-90"]
+CMPPM->{TSBN,KQV}
+WGS->DVSJ [comment="-69,+136"]
+DVSJ->WGS [comment="69,-136"]
+TSBN->KMS [comment="-40,+218"]
+KMS->TSBN [comment="40,-218"]
+JS->"[10392, 17330]"
+KKND->NVP [comment="-115,+147"]
+NVP->KKND [comment="115,-147"]
+CTC->VGT [comment="+209,-111"]
+VGT->CTC [comment="-209,111"]
+RPW->"[11969, 16688]"
+DCC->"[13947, 16284]"
+GMWJM->CQ [comment="-28,+40"]
+CQ->GMWJM [comment="28,-40"]
+JB->{JCNWMK,DDS}
+WDMD->"[11428, 16693]"
+BTMM->{NNQCB,SHQRSW}
+MKV->{FMQJNT,KBSCF}
+TGKM->{WWKHVS,KH}
+FDBCM->BF [comment="+148,-40"]
+BF->FDBCM [comment="-148,40"]
+PSFDV->BMKWFS [comment="+107,+137"]
+BMKWFS->PSFDV [comment="-107,-137"]
+JVM->KQK [comment="+64,+47"]
+KQK->JVM [comment="-64,-47"]
+BPPP->{RGWKW,SWKWCG}
+CG->TVJ [comment="-81,-61"]
+TVJ->CG [comment="81,61"]
+DVJ->{HGM,MWGKVT}
+NQ->{CHKBM,TCPND}
+HSBJG->{FHGDGQ,QKD}
+QW->{HQ,HCKF}
+RGJNC->{PNVP,HNC}
+PB->{MB,CCHPV}
+JMBSD->WHW [comment="+191,+32"]
+WHW->JMBSD [comment="-191,-32"]
+SGCQRD->{FPBMP,RG}
+WJWM->{RTCG,NNN}
+HVHQBJ->RMTV [comment="-349,+283"]
+RMTV->HVHQBJ [comment="349,-283"]
+SMSK->{QF,MCCQ}
+FPFKN->"[10532, 17557]"
+TTKVJR->GM [comment="-213,+92"]
+GM->TTKVJR [comment="213,-92"]
+QJCC->{HJMD,WTK}
+NSFHR->FMSQJW [comment="-2,+65"]
+FMSQJW->NSFHR [comment="2,-65"]
+VDDV->G [comment="+26,-24"]
+G->VDDV [comment="-26,24"]
+MPJTTR->{KHFFPW,QN}
+CDFC->{NKW,CHHRJ}
+BFMPW->{GDFRF,NT}
+GFQRRJ->HJSBP [comment="+93,+60"]
+HJSBP->GFQRRJ [comment="-93,-60"]
+WTT->{CKQTNB,CPT}
+VP->{D,MRJ}
+RCQ->QWQKS [comment="-17,+28"]
+QWQKS->RCQ [comment="17,-28"]
+FDBCM->{HHNHMG,BKBWQP}
+MQWPT->SWVNNP [comment="+117,-196"]
+SWVNNP->MQWPT [comment="-117,196"]
+RMDQH->{GGHHH,MN}
+TJK->{KPP,TDKSTG}
+QMWMG->VC [comment="-58,+302"]
+VC->QMWMG [comment="58,-302"]
+MRJ->TK [comment="-7,-56"]
+TK->MRJ [comment="7,56"]
+HDTHN->{GHS,QRJNQT}
+FR->HWH [comment="-66,+137"]
+HWH->FR [comment="66,-137"]
+HTVPM->{MNTSM,FT}
+WTTJT->{PSSKB,BQDDK}
+VDHCQ->WTTJT [comment="-49,+105"]
+WTTJT->VDHCQ [comment="49,-105"]
+GHVJSN->{DWDFSQ,WD}
+MND->JQ [comment="-238,-335"]
+JQ->MND [comment="238,335"]
+KS->"[13984, 18417]"
+MWMVH->NHVWT [comment="-36,-199"]
+NHVWT->MWMVH [comment="36,199"]
+HHFBWJ->{CGR,KDB}
+PF->{TWT,DJHMV}
+PQ->"[10868, 18163]"
+WGRR->RCSM [comment="-54,-18"]
+RCSM->WGRR [comment="54,18"]
+DP->RHTVN [comment="-227,-97"]
+RHTVN->DP [comment="227,97"]
+DTHHBQ->{SNC,PNVP}
+SS->QBNF [comment="-140,-265"]
+QBNF->SS [comment="140,265"]
+MVPHC->TQS [comment="-88,-26"]
+TQS->MVPHC [comment="88,26"]
+DV->"[13857, 17823]"
+SB->{KSB,JSR}
+PCBBC->{MFHBRN,JKHR}
+DBCHG->"[10937, 17766]"
+TP->{TSNS,PRB}
+SPBTH->"[13141, 17696]"
+GGT->{DD,MWP}
+NTG->NDVS [comment="+1,-91"]
+NDVS->NTG [comment="-1,91"]
+BRMS->"[13611, 17796]"
+VQTS->{NGWSR,HK}
+NKSTF->{QGT,VNF}
+CDFC->{SWHPC,DJFKFV}
+VGMC->{PSJBDB,HG}
+PCBBC->PFJFR [comment="+177,-140"]
+PFJFR->PCBBC [comment="-177,140"]
+VTDCQ->SDDNK [comment="+40,-150"]
+SDDNK->VTDCQ [comment="-40,150"]
+DB->FPCBN [comment="-38,+211"]
+FPCBN->DB [comment="38,-211"]
+GCNTP->{WGV,QTTCB}
+PTNNBB->MTMB [comment="-153,+141"]
+MTMB->PTNNBB [comment="153,-141"]
+FHMFMN->{TG,KKMVRS}
+RVD->PRMC [comment="-15,+34"]
+PRMC->RVD [comment="15,-34"]
+RG->GTG [comment="-331,+32"]
+GTG->RG [comment="331,-32"]
+WW->GTG [comment="-331,+32"]
+GTG->WW [comment="331,-32"]
+KSBTV->PR [comment="+181,+150"]
+PR->KSBTV [comment="-181,-150"]
+BJDMK->SJNK [comment="+100,+179"]
+SJNK->BJDMK [comment="-100,-179"]
+MQMBSF->TRRKB [comment="+204,+49"]
+TRRKB->MQMBSF [comment="-204,-49"]
+JBG->BVNQ [comment="+34,-242"]
+BVNQ->JBG [comment="-34,242"]
+KTDKK->{RVS,TTNSFW}
+CP->DB [comment="-348,-48"]
+DB->CP [comment="348,48"]
+SFRMSJ->{MNHVR,HRSSKS}
+PHT->VK [comment="-221,-348"]
+VK->PHT [comment="221,348"]
+DFHK->QF [comment="-111,-155"]
+QF->DFHK [comment="111,155"]
+QPHP->{NN,DDH}
+FGCNC->QKFH [comment="-73,+54"]
+QKFH->FGCNC [comment="73,-54"]
+PVBPK->SC [comment="-66,-79"]
+SC->PVBPK [comment="66,79"]
+QPWC->{VNF,QGT}
+NKW->"[13967, 16777]"
+TBD->{HSW,CVGJC}
+GFFCSH->{KDB,BDS}
+VTVJQR->{KT,DVRHD}
+WRB->{KTDKK,PQ}
+NGWSR->RNHK [comment="-261,+1"]
+RNHK->NGWSR [comment="261,-1"]
+FNQRMV->JR [comment="-105,-68"]
+JR->FNQRMV [comment="105,68"]
+DC->PKMFJ [comment="-75,+31"]
+PKMFJ->DC [comment="75,-31"]
+PGHKVK->{DWPT,MBQN}
+RRBFPF->"[13262, 17661]"
+PVND->N [comment="-187,+94"]
+N->PVND [comment="187,-94"]
+MRCRFW->NPC [comment="+132,+116"]
+NPC->MRCRFW [comment="-132,-116"]
+TJTQ->{GCRJVT,FCDQC}
+WBS->QR [comment="+184,+384"]
+QR->WBS [comment="-184,-384"]
+FGVDG->CBGQG [comment="+313,-12"]
+CBGQG->FGVDG [comment="-313,12"]
+GGHPG->"[11339, 17177]"
+JW->{KCMB,QRJSQ}
+KCVNW->MMWK [comment="+116,-326"]
+MMWK->KCVNW [comment="-116,326"]
+MNHVR->JKHR [comment="+421,+90"]
+JKHR->MNHVR [comment="-421,-90"]
+HVHQBJ->{TKKTGS,KQ}
+BMHPM->{TRT,SQPHQ}
+MC->{QH,KBGDCP}
+TNT->{NWKF,PVVF}
+SKTTDD->{FMCVH,TTB}
+DVSJ->{SHHVBK,TJTMR}
+PGD->"[13299, 17831]"
+WBRKM->{VCH,BHRJ}
+PNVP->FBFPRC [comment="-55,-224"]
+FBFPRC->PNVP [comment="55,224"]
+FFJV->JP [comment="+14,+286"]
+JP->FFJV [comment="-14,-286"]
+VVGWTC->{PJTM,CTV}
+HTCHMQ->GV [comment="+57,-118"]
+GV->HTCHMQ [comment="-57,118"]
+NVJ->SSSR [comment="-249,+53"]
+SSSR->NVJ [comment="249,-53"]
+SWCRSJ->{VFJ,TJRT}
+PGD->{WGJCD,PDM}
+HBN->{SQ,WNSB}
+QGRGCK->{FDQG,SHQRSW}
+DQMJSK->RNKK [comment="+49,-14"]
+RNKK->DQMJSK [comment="-49,14"]
+HSW->{SNHHQ,MFVTW}
+QBNF->WKSHFM [comment="-123,-142"]
+WKSHFM->QBNF [comment="123,142"]
+DCQ->GNB [comment="+136,-39"]
+GNB->DCQ [comment="-136,39"]
+W->SJFVDV [comment="-225,+160"]
+SJFVDV->W [comment="225,-160"]
+GFT->WGJCD [comment="+334,+65"]
+WGJCD->GFT [comment="-334,-65"]
+JDCPRH->{QFSRVQ,DHD}
+TGKM->{HKDRF,WWKHVS}
+FSCN->CVPK [comment="-71,+92"]
+CVPK->FSCN [comment="71,-92"]
+N->"[11099, 17312]"
+SWS->VC [comment="-302,-9"]
+VC->SWS [comment="302,9"]
+BW->{FNGNGN,THWST}
+JPCFC->VP [comment="-215,-92"]
+VP->JPCFC [comment="215,92"]
+KRVMKN->{PGHKVK,FCVWJ}
+SCGWTD->{QDRTQW,DGW}
+HMJJ->FQ [comment="-74,+60"]
+FQ->HMJJ [comment="74,-60"]
+MFHBRN->HRSSKS [comment="-421,-90"]
+HRSSKS->MFHBRN [comment="421,90"]
+TQMKDH->RMDQH [comment="-233,+45"]
+RMDQH->TQMKDH [comment="233,-45"]
+QCB->{THTNN,GNQNFP}
+VCTM->"[11185, 16928]"
+WGVQCF->{PTK,FJ}
+J->PN [comment="+10,+148"]
+PN->J [comment="-10,-148"]
+NJV->FF [comment="+136,-23"]
+FF->NJV [comment="-136,23"]
+KQ->NR [comment="+103,+70"]
+NR->KQ [comment="-103,-70"]
+RPTJ->"[13613, 16939]"
+GD->{GF,QPPRD}
+PMJRPW->{NSCJ,SCNBN}
+TK->{RCQ,F}
+S->{JD,DCQ}
+RCSM->TCGKKP [comment="-63,-248"]
+TCGKKP->RCSM [comment="63,248"]
+MMWK->{VVWWVW,NWWCRP}
+FBJRM->PFJFR [comment="+74,+54"]
+PFJFR->FBJRM [comment="-74,-54"]
+WHP->{JBHMV,HTCHMQ}
+MFBJ->JGRFP [comment="+152,+52"]
+JGRFP->MFBJ [comment="-152,-52"]
+BK->{RPCJ,KHVRQ}
+SWBQF->{JF,WV}
+VGD->BKBWQP [comment="-153,-47"]
+BKBWQP->VGD [comment="153,47"]
+CC->{HW,RCSVC}
+DGW->NQGF [comment="+210,+48"]
+NQGF->DGW [comment="-210,-48"]
+WDRFTR->{QQPKJ,FHR}
+SDT->"[13165, 17723]"
+JCMRT->"[13772, 18588]"
+CGPFBP->{HVTGNB,SHSJSR}
+DW->{BPD,WDJCNK}
+QT->{DT,CT}
+VKCJJ->TN [comment="-101,-137"]
+TN->VKCJJ [comment="101,137"]
+MQMBSF->GWWR [comment="+204,+49"]
+GWWR->MQMBSF [comment="-204,-49"]
+NT->"[13902, 18645]"
+RWMV->FPBGW [comment="+88,-85"]
+FPBGW->RWMV [comment="-88,85"]
+SMSK->{JPMW,KPBJW}
+K->"[11552, 16952]"
+QVT->THD [comment="-75,-151"]
+THD->QVT [comment="75,151"]
+HSBJG->"[14036, 17094]"
+QHG->{QSSJC,TDKFMJ}
+QWJTSD->{RJH,KDNP}
+TWT->PJTCV [comment="+31,-87"]
+PJTCV->TWT [comment="-31,87"]
+QSSJC->"[10316, 18105]"
+VQNCJG->VVRCK [comment="-82,+152"]
+VVRCK->VQNCJG [comment="82,-152"]
+MVPHC->{RNVGTT,WTGJ}
+VQTS->{SNC,PRB}
+JVNM->VVGWTC [comment="-337,-145"]
+VVGWTC->JVNM [comment="337,145"]
+DGPHVF->{QMTP,VDR}
+QBPKBW->RMRQN [comment="+321,-322"]
+RMRQN->QBPKBW [comment="-321,322"]
+MWP->{SWKT,VTDCQ}
+MKCK->DK [comment="+217,+70"]
+DK->MKCK [comment="-217,-70"]
+QJKHV->BRM [comment="-152,-85"]
+BRM->QJKHV [comment="152,85"]
+TCGKKP->{GSFV,BS}
+NMDCS->BFMPW [comment="-281,-248"]
+BFMPW->NMDCS [comment="281,248"]
+GMWJM->FSCN [comment="-28,+40"]
+FSCN->GMWJM [comment="28,-40"]
+TRRKB->"[13727, 18231]"
+KJKPH->QCTS [comment="-422,+218"]
+QCTS->KJKPH [comment="422,-218"]
+JC->QGDG [comment="-395,+138"]
+QGDG->JC [comment="395,-138"]
+GCSWWT->"[14311, 17046]"
+TRF->{HNDTKG,PVBPK}
+DHD->{HHHMR,PSHTM}
+KPP->HTVPM [comment="+390,+226"]
+HTVPM->KPP [comment="-390,-226"]
+NWWCRP->FFJV [comment="-184,-311"]
+FFJV->NWWCRP [comment="184,311"]
+TWCF->{HKTRS,NFSR}
+TQCSHQ->{NHVWT,VST}
+JTFDDB->{B,RSQQ}
+HGM->{SNWQ,VQSRGP}
+BMHPM->{SKNJKT,TRT}
+VQ->{VRVV,KRF}
+B->{MFTTTG,TF}
+FDR->FN [comment="+204,+93"]
+FN->FDR [comment="-204,-93"]
+VBFPVH->"[10916, 17163]"
+CP->"[13422, 18154]"
+JW->{KCMB,KJKPH}
+GR->SKTTDD [comment="-181,-113"]
+SKTTDD->GR [comment="181,113"]
+WNDKKR->{NRJSS,QVJT}
+FMVDF->"[13406, 18039]"
+PKSBV->SMPK [comment="-2,-255"]
+SMPK->PKSBV [comment="2,255"]
+SJFVDV->{FCPHJ,BV}
+FT->{TRJBJT,FVSMQK}
+JD->{KJGH,P}
+BWHV->"[14478, 16833]"
+BND->NJ [comment="-79,-289"]
+NJ->BND [comment="79,289"]
+WSRNT->NJQBC [comment="+261,+265"]
+NJQBC->WSRNT [comment="-261,-265"]
+KRF->WMQVB [comment="-61,+156"]
+WMQVB->KRF [comment="61,-156"]
+NSCJ->NTP [comment="+185,-314"]
+NTP->NSCJ [comment="-185,314"]
+GQ->{KKSRRR,GFT}
+BDQF->{JCMRT,JKHQDT}
+KCVNW->{GW,RWGNTW}
+QWF->JQ [comment="-238,-335"]
+JQ->QWF [comment="238,335"]
+GSGGKJ->"[14315, 17080]"
+VVTT->"[10841, 17618]"
+PRV->"[10797, 17728]"
+FB->{MFBJ,HRKMJB}
+WSRNT->BQBG [comment="+21,+239"]
+BQBG->WSRNT [comment="-21,-239"]
+KKBDC->{MSQ,RCG}
+DJHMV->"[14334, 17772]"
+DCRFGB->"[11191, 17020]"
+MFTTTG->S [comment="-23,+48"]
+S->MFTTTG [comment="23,-48"]
+CHNGH->"[14400, 17284]"
+QPWWP->{SGG,CMKW}
+WBCD->"[12421, 16973]"
+VDVRMV->"[10689, 17826]"
+WTHR->NQGF [comment="+210,+48"]
+NQGF->WTHR [comment="-210,-48"]
+TQKCWV->{FPBGW,MMD}
+QCHD->{TSVKN,WNDKKR}
+CBVGD->{GFQRRJ,PFBF}
+WKQJ->JJMN [comment="+20,+81"]
+JJMN->WKQJ [comment="-20,-81"]
+KJ->{GHQTNH,GGGC}
+BWHV->BDNBH [comment="+28,-90"]
+BDNBH->BWHV [comment="-28,90"]
+DN->GCJRH [comment="+242,+56"]
+GCJRH->DN [comment="-242,-56"]
+CHNGH->{QQPKJ,FHR}
+BKCT->NFMBH [comment="-28,-161"]
+NFMBH->BKCT [comment="28,161"]
+TQMKDH->{SQPHQ,TWCF}
+X->GQMHC [comment="-102,-17"]
+GQMHC->X [comment="102,17"]
+SCKJNQ->{HWNSS,RWHCP}
+BVF->NBD [comment="+279,-210"]
+NBD->BVF [comment="-279,210"]
+TRJBJT->"[14237, 15985]"
+RNSW->{FMVDF,FWWDK}
+RDD->FP [comment="+107,+145"]
+FP->RDD [comment="-107,-145"]
+MCKRP->MGCDKV [comment="+128,+173"]
+MGCDKV->MCKRP [comment="-128,-173"]
+THSB->{SWBQF,MBJWC}
+BMC->NWWJHC [comment="-98,+233"]
+NWWJHC->BMC [comment="98,-233"]
+FND->VVWWVW [comment="+184,+311"]
+VVWWVW->FND [comment="-184,-311"]
+WKCH->HMTJTV [comment="-258,-132"]
+HMTJTV->WKCH [comment="258,132"]
+FVMVWS->"[14350, 17716]"
+HHFBWJ->{DVRHD,CGR}
+SVCFB->"[14049, 18350]"
+FNGNGN->FSCN [comment="+61,+189"]
+FSCN->FNGNGN [comment="-61,-189"]
+CGQ->CGDS [comment="-172,+131"]
+CGDS->CGQ [comment="172,-131"]
+VJ->{WCTPK,RMQH}
+SHD->JN [comment="-254,+214"]
+JN->SHD [comment="254,-214"]
+KV->QSQWHM [comment="-2,-142"]
+QSQWHM->KV [comment="2,142"]
+RFP->{TN,CDGH}
+RSQQ->MW [comment="-41,-259"]
+MW->RSQQ [comment="41,259"]
+QDK->NR [comment="+20,+31"]
+NR->QDK [comment="-20,-31"]
+HS->TPS [comment="-233,-15"]
+TPS->HS [comment="233,15"]
+BK->{RPCJ,WKHWMK}
+DFHK->"[14796, 16601]"
+MTMB->{RS,GQD}
+KNGBF->STF [comment="+63,+78"]
+STF->KNGBF [comment="-63,-78"]
+JNHB->"[13732, 18427]"
+WP->MT [comment="+137,-126"]
+MT->WP [comment="-137,126"]
+GFQ->{MNWSMB,WVJKFP}
+SVCFB->{TPS,KW}
+PN->{SS,JPCFC}
+MNMCCR->"[15246, 16079]"
+TFFCGP->"[14251, 17009]"
+DVJ->{DDT,MWGKVT}
+QGDG->MD [comment="-97,+27"]
+MD->QGDG [comment="97,-27"]
+DQ->{JFW,RHKKMT}
+VTSSS->"[14676, 17934]"
+RNF->"[11053, 17712]"
+SDDNK->"[11352, 18571]"
+GHTDDM->WNCRJH [comment="+186,+298"]
+WNCRJH->GHTDDM [comment="-186,-298"]
+KFGQG->JGRFP [comment="+152,+52"]
+JGRFP->KFGQG [comment="-152,-52"]
+KH->{VFJ,TJRT}
+HRKMJB->{RSNSP,TPJGC}
+TT->{PSSKB,BQDDK}
+V->{PGWWW,FBGTBK}
+TDDJV->"[11282, 16614]"
+BND->RTQVVC [comment="-79,-289"]
+RTQVVC->BND [comment="79,289"]
+BJ->"[13945, 19297]"
+TDNWJG->KCBS [comment="-365,-17"]
+KCBS->TDNWJG [comment="365,17"]
+DJBJ->{TTJ,PHT}
+SNCDM->"[13740, 18956]"
+TGKVQ->QHQNN [comment="-30,+35"]
+QHQNN->TGKVQ [comment="30,-35"]
+DSBJB->{SB,MSCR}
+HKDRF->PWDJB [comment="-73,+66"]
+PWDJB->HKDRF [comment="73,-66"]
+PQMWKK->JRCF [comment="-26,-343"]
+JRCF->PQMWKK [comment="26,343"]
+BDN->JCMTH [comment="+15,+4"]
+JCMTH->BDN [comment="-15,-4"]
+QDN->{K,DGG}
+VC->PGWN [comment="-201,+283"]
+PGWN->VC [comment="201,-283"]
+SR->DGJ [comment="+244,+48"]
+DGJ->SR [comment="-244,-48"]
+TRF->QCTS [comment="-422,+218"]
+QCTS->TRF [comment="422,-218"]
+DTHHBQ->DJBJ [comment="-279,+230"]
+DJBJ->DTHHBQ [comment="279,-230"]
+GHS->GCSWWT [comment="-94,-43"]
+GCSWWT->GHS [comment="94,43"]
+HQBTTN->JRCF [comment="-26,-343"]
+JRCF->HQBTTN [comment="26,343"]
+PVBPK->{FTNCCS,QKFH}
+SCJ->"[13614, 17891]"
+TC->WTT [comment="+85,+4"]
+WTT->TC [comment="-85,-4"]
+SCKJNQ->{WHCM,RWHCP}
+CS->MKV [comment="+346,-223"]
+MKV->CS [comment="-346,223"]
+SQPR->TQS [comment="-88,-26"]
+TQS->SQPR [comment="88,26"]
+SFQPR->{KHK,BKQQ}
+FGVDG->DK [comment="+313,-12"]
+DK->FGVDG [comment="-313,12"]
+CPT->DPNJG [comment="-175,+255"]
+DPNJG->CPT [comment="175,-255"]
+SNCDM->NGWG [comment="-41,-407"]
+NGWG->SNCDM [comment="41,407"]
+TDQTH->"[13832, 18479]"
+WNCRJH->NFBR [comment="+176,-313"]
+NFBR->WNCRJH [comment="-176,313"]
+GNB->{TTKVJR,WDMD}
+CSQC->WTK [comment="+48,+281"]
+WTK->CSQC [comment="-48,-281"]
+NTS->{VBMNJ,GK}
+FNQRMV->RDD [comment="-105,-68"]
+RDD->FNQRMV [comment="105,68"]
+KW->"[14256, 18268]"
+PRMC->{SHD,TJK}
+WWK->{KTQRMS,BFGDMR}
+GJVM->{CFFF,TPDKJ}
+VTVJQR->{WNJV,KT}
+KGSD->{CQRQV,PRB}
+KC->PRFKC [comment="-60,-181"]
+PRFKC->KC [comment="60,181"]
+BNW->{SG,BMC}
+TC->TTW [comment="+85,+4"]
+TTW->TC [comment="-85,-4"]
+PVD->PGTMP [comment="-148,-326"]
+PGTMP->PVD [comment="148,326"]
+RRQ->{QDK,WW}
+FQWVD->WNQD [comment="-55,-213"]
+WNQD->FQWVD [comment="55,213"]
+FBJRM->{SNCK,TWDFP}
+P->"[11467, 17248]"
+SCNBN->{VPJ,KFWW}
+WDQ->VTSSS [comment="-281,-105"]
+VTSSS->WDQ [comment="281,105"]
+SVJBD->{TDDJV,NWH}
+HNQMF->{GPPMW,RNSW}
+DTV->{FSJFHM,BSCGKR}
+WS->CHHRJ [comment="-263,-147"]
+CHHRJ->WS [comment="263,147"]
+JPT->{RTCG,NNN}
+HG->KMS [comment="-40,+218"]
+KMS->HG [comment="40,-218"]
+DTV->{BSCGKR,BFPT}
+JBJDD->WFMJR [comment="+87,+72"]
+WFMJR->JBJDD [comment="-87,-72"]
+VGMC->{WS,PSJBDB}
+GHTDDM->"[13928, 18162]"
+KNBVGP->VTFHDT [comment="-16,-115"]
+VTFHDT->KNBVGP [comment="16,115"]
+PNKGW->SKMVV [comment="-160,+75"]
+SKMVV->PNKGW [comment="160,-75"]
+CC->{RCSVC,JFRSDR}
+HT->{FMCVH,TTB}
+RRBFPF->{HB,BMKWFS}
+FGQ->{CMFP,SBK}
+VST->QC [comment="+36,+199"]
+QC->VST [comment="-36,-199"]
+NCNGFD->NDVS [comment="+1,-91"]
+NDVS->NCNGFD [comment="-1,91"]
+HF->"[11522, 17224]"
+QTRKN->{QMDNW,CKQTNB}
+QJ->VBMNJ [comment="+113,-72"]
+VBMNJ->QJ [comment="-113,72"]
+GDFRF->"[14196, 18987]"
+FMP->{VW,FHCFGS}
+VNS->{SSSR,HDFDRQ}
+SWVNNP->VFCSD [comment="-50,+134"]
+VFCSD->SWVNNP [comment="50,-134"]
+PTK->{PRV,VVTT}
+VNS->{MWMVH,QC}
+HDNGNJ->FFJFP [comment="+140,-181"]
+FFJFP->HDNGNJ [comment="-140,181"]
+BPPP->{JBJDD,SWKWCG}
+QPKS->Q [comment="-86,+137"]
+Q->QPKS [comment="86,-137"]
+GQ->QHQNN [comment="-30,+35"]
+QHQNN->GQ [comment="30,-35"]
+QBFFWB->{ND,QMFGTB}
+QH->{FVDHPN,VH}
+RHKKMT->{DN,HPMN}
+HDVT->{FKNR,THSB}
+FKJ->{RNF,NRN}
+NFBR->HMQQ [comment="+67,-1"]
+HMQQ->NFBR [comment="-67,1"]
+WDQ->{FPBGW,MMD}
+QWF->RHTVN [comment="-227,-97"]
+RHTVN->QWF [comment="227,97"]
+VJTQSG->{MTCDV,JNR}
+WNJV->{HCKF,HQ}
+DBG->RPW [comment="-156,-359"]
+RPW->DBG [comment="156,359"]
+QRJSQ->{FPCBN,NFBR}
+FRC->KHW [comment="-34,-67"]
+KHW->FRC [comment="34,67"]
+KPRGG->KNDGQ [comment="-54,-255"]
+KNDGQ->KPRGG [comment="54,255"]
+WHSSM->PTNNBB [comment="+326,-1"]
+PTNNBB->WHSSM [comment="-326,1"]
+WVV->"[11555, 17048]"
+TMB->{TQKCWV,DF}
+QT->{DT,BQBG}
+VQGP->{JSR,KSB}
+WPNBRF->"[13631, 17019]"
+PNKGW->PQHBTF [comment="-160,+75"]
+PQHBTF->PNKGW [comment="160,-75"]
+DJ->BNNNKH [comment="-159,-59"]
+BNNNKH->DJ [comment="159,59"]
+PT->{VCTM,QTCSH}
+THWST->HJSBP [comment="+93,+60"]
+HJSBP->THWST [comment="-93,-60"]
+NWKF->WNSB [comment="+230,+92"]
+WNSB->NWKF [comment="-230,-92"]
+QWQKS->{C,DWTBCM}
+QTCSH->{FBK,KDS}
+WSMQS->NGWG [comment="-41,-407"]
+NGWG->WSMQS [comment="41,407"]
+PFW->{WKQJ,SRGHRM}
+CT->{DJ,QG}
+QBV->"[13820, 17414]"
+TMB->"[14380, 16989]"
+SDT->{BM,WV}
+JRS->DHD [comment="-84,+37"]
+DHD->JRS [comment="84,-37"]
+VCH->TWDFP [comment="+63,+98"]
+TWDFP->VCH [comment="-63,-98"]
+KNBVGP->JT [comment="-364,+172"]
+JT->KNBVGP [comment="364,-172"]
+HQDSW->BJDMK [comment="+58,-179"]
+BJDMK->HQDSW [comment="-58,179"]
+QGRGCK->TTJ [comment="+221,+348"]
+TTJ->QGRGCK [comment="-221,-348"]
+BPMR->"[15369, 16071]"
+NRJSS->SHSJSR [comment="-59,+289"]
+SHSJSR->NRJSS [comment="59,-289"]
+BDQF->RQWVSH [comment="+38,+178"]
+RQWVSH->BDQF [comment="-38,-178"]
+FWWDK->"[13564, 17501]"
+QDM->QTVKSC [comment="+148,+408"]
+QTVKSC->QDM [comment="-148,-408"]
+VBTNK->{NTH,QBFFWB}
+FMP->{FHCFGS,PR}
+FCPHJ->"[11652, 16837]"
+MD->{WWK,DV}
+TMVF->GVHMJK [comment="+41,+37"]
+GVHMJK->TMVF [comment="-41,-37"]
+SFRMSJ->"[14139, 17982]"
+VQSRGP->{GF,QPPRD}
+MKFN->"[14167, 18891]"
+TCPND->{PBVKTC,WBJT}
+JWW->{JJNCH,WKQJ}
+SWJM->{KDB,GB}
+VFWS->{WDWFJ,TMVF}
+CHP->PKBH [comment="-182,+91"]
+PKBH->CHP [comment="182,-91"]
+SQ->PVVF [comment="-230,-92"]
+PVVF->SQ [comment="230,92"]
+HP->MC [comment="-251,-147"]
+MC->HP [comment="251,147"]
+DD->"[11069, 18065]"
+WKTD->GVHMJK [comment="+41,+37"]
+GVHMJK->WKTD [comment="-41,-37"]
+RVS->"[10490, 17522]"
+CQJW->PW [comment="+98,+182"]
+PW->CQJW [comment="-98,-182"]
+F->{FNKPK,VDDV}
+GGTBK->VJ [comment="+428,+5"]
+VJ->GGTBK [comment="-428,-5"]
+SRGHRM->{DGD,WFMJR}
+CTV->M [comment="-261,-271"]
+M->CTV [comment="261,271"]
+CBWSMJ->{HS,CK}
+RPT->{HT,FGQ}
+PMRG->{WPD,HWNSS}
+JCMTH->FF [comment="+136,-23"]
+FF->JCMTH [comment="-136,23"]
+NTS->{QKD,VBMNJ}
+CCHPV->DJFKFV [comment="+71,+13"]
+DJFKFV->CCHPV [comment="-71,-13"]
+GJVM->{MBPK,TP}
+VBVVV->NBW [comment="-100,+151"]
+NBW->VBVVV [comment="100,-151"]
+BFGDMR->{NSHSFT,CGQ}
+JVM->"[13636, 17129]"
+SWQV->"[13639, 17155]"
+BBGJQ->{QTTCB,WGV}
+BV->DBG [comment="+97,+56"]
+DBG->BV [comment="-97,-56"]
+Q->{HRPJT,QJKHV}
+VFCSD->"[11509, 17130]"
+SMRTR->DCRFGB [comment="+50,-59"]
+DCRFGB->SMRTR [comment="-50,59"]
+QCB->{CSQC,JCVNMN}
+PKSBV->{WDJCNK,BPD}
+MPJTTR->{HKTRS,NFSR}
+G->FKJ [comment="-134,-103"]
+FKJ->G [comment="134,103"]
+R->"[10841, 16819]"
+WQCMSM->"[14045, 17031]"
+RMRQN->NBD [comment="+279,-210"]
+NBD->RMRQN [comment="-279,210"]
+KHVRQ->DGJ [comment="+244,+48"]
+DGJ->KHVRQ [comment="-244,-48"]
+MT->RQWVSH [comment="+38,+178"]
+RQWVSH->MT [comment="-38,-178"]
+WT->DDH [comment="-56,+125"]
+DDH->WT [comment="56,-125"]
+SWQV->{SCJDHP,WHW}
+QSVKJN->{BW,TFFCGP}
+CS->RK [comment="+346,-223"]
+RK->CS [comment="-346,223"]
+JDCPRH->{SFQPR,WM}
+GNH->{VM,FQNQ}
+WDRFTR->BF [comment="+148,-40"]
+BF->WDRFTR [comment="-148,40"]
+VBTSNN->"[11000, 18340]"
+SM->{BFKKHK,VNV}
+NQ->{BNDC,JRGN}
+VWHHCC->NSHSFT [comment="+172,-131"]
+NSHSFT->VWHHCC [comment="-172,131"]
+RJH->{PVND,CGST}
+MW->W [comment="-89,+139"]
+W->MW [comment="89,-139"]
+FNKPK->{VBFPVH,H}
+KTTDT->"[12055, 17009]"
+QMTP->{TFGP,RNHK}
+KDS->"[11228, 17255]"
+HFFDTG->"[13037, 17946]"
+C->{MFVDKH,RQGSKB}
+GGGC->GCRJVT [comment="-226,-90"]
+GCRJVT->GGGC [comment="226,90"]
+JFRSDR->TCKH [comment="-42,-77"]
+TCKH->JFRSDR [comment="42,77"]
+WVJKFP->MN [comment="+218,-71"]
+MN->WVJKFP [comment="-218,71"]
+GRJ->{RSNSP,MKFN}
+DWTBCM->{WVV,QDN}
+PQMWKK->{SNWQ,FCVWJ}
+SQPR->{RNNNQ,WPRFFK}
+FN->PJTCV [comment="+31,-87"]
+PJTCV->FN [comment="-31,87"]
+FRC->DPFHG [comment="-34,-67"]
+DPFHG->FRC [comment="34,67"]
+RSNSP->{CCPTD,NTG}
+D->{JTFDDB,WH}
+PDB->"[10931, 17069]"
+HPMN->HF [comment="-90,-14"]
+HF->HPMN [comment="90,14"]
+NB->{HNQMF,NK}
+TPDKJ->BNDC [comment="+266,+225"]
+BNDC->TPDKJ [comment="-266,-225"]
+MJSQ->HNC [comment="+193,-44"]
+HNC->MJSQ [comment="-193,44"]
+HVTGNB->QVJT [comment="+59,-289"]
+QVJT->HVTGNB [comment="-59,289"]
+MVSSFK->WTTQ [comment="-48,-134"]
+WTTQ->MVSSFK [comment="48,134"]
+HKN->STF [comment="+63,+78"]
+STF->HKN [comment="-63,-78"]
+SM->{WQFR,BFKKHK}
+QTTCB->JV [comment="+46,+136"]
+JV->QTTCB [comment="-46,-136"]
+RS->"[11151, 17499]"
+BCNQ->{VPJ,KFWW}
+WKHWMK->{BJDMK,CBGQG}
+VFWS->{NJV,WDWFJ}
+QTVKSC->PWDJB [comment="-73,+66"]
+PWDJB->QTVKSC [comment="73,-66"]
+H->"[11416, 17429]"
+MND->"[13451, 17903]"
+KJGH->WRB [comment="+334,-354"]
+WRB->KJGH [comment="-334,354"]
+RMQH->{HKN,KQK}
+RWGNTW->"[13470, 17760]"
+HTVPM->"[13539, 17693]"
+KKBDC->"[13930, 16679]"
+GGHHH->MNWSMB [comment="-218,+71"]
+MNWSMB->GGHHH [comment="218,-71"]
+QPHP->CSK [comment="-151,-278"]
+CSK->QPHP [comment="151,278"]
+BTMM->WKGRVQ [comment="-36,-45"]
+WKGRVQ->BTMM [comment="36,45"]
+WH->PDB [comment="+144,-4"]
+PDB->WH [comment="-144,4"]
+TDKFMJ->"[10816, 18343]"
+SNCK->BHRJ [comment="-63,-98"]
+BHRJ->SNCK [comment="63,98"]
+T->QHG [comment="+320,-141"]
+QHG->T [comment="-320,141"]
+FJ->QPKS [comment="+113,-52"]
+QPKS->FJ [comment="-113,52"]
+FMW->GNQNFP [comment="+32,+147"]
+GNQNFP->FMW [comment="-32,-147"]
+BRM->"[10701, 17865]"
+NJSN->{HPFHSR,SRGHRM}
+HDVT->{FKNR,TQKCWV}
+DQMJSK->WKTD [comment="+49,-14"]
+WKTD->DQMJSK [comment="-49,14"]
+JCH->"[11858, 16770]"
+NMDCS->RNKK [comment="-281,-248"]
+RNKK->NMDCS [comment="281,248"]
+CBVGD->{BVF,PFBF}
+WWR->{QG,WSJCK}
+WBCD->VCR [comment="-115,-297"]
+VCR->WBCD [comment="115,297"]
+PGWWW->VDVRMV [comment="+113,-216"]
+VDVRMV->PGWWW [comment="-113,216"]
+WSRNT->GMCPH [comment="+21,+239"]
+GMCPH->WSRNT [comment="-21,-239"]
+{ rank=source;GM;WD;QR;FBK;GSFV;VWB;KNGBF;DPFHG;BVNQ;HRPJT;JKHQDT;TCKH;JGG;TTNSFW;QDM;GCJRH;HJHP;GQD;BCNQ;DFQ;PQHBTF;WMS;JBHMV;CRP;WQFR;CQ;PKDK;BSRMCD;NCNGFD;FHGDGQ;PFW;JT;JS;RPW;DCC;WDMD;FPFKN;KS;PQ;DV;DBCHG;SPBTH;BRMS;NKW;RRBFPF;GGHPG;PGD;N;VCTM;RPTJ;SDT;JCMRT;NT;K;HSBJG;QSSJC;TRRKB;GCSWWT;VBFPVH;CP;FMVDF;BWHV;GSGGKJ;VVTT;PRV;DJHMV;DCRFGB;CHNGH;WBCD;VDVRMV;TRJBJT;FVMVWS;SVCFB;DFHK;JNHB;MNMCCR;TFFCGP;VTSSS;RNF;SDDNK;TDDJV;BJ;SNCDM;SCJ;TDQTH;KW;P;GHTDDM;HF;GDFRF;WVV;WPNBRF;QBV;TMB;BPMR;FWWDK;FCPHJ;SFRMSJ;MKFN;DD;RVS;JVM;SWQV;VFCSD;R;WQCMSM;VBTSNN;KTTDT;KDS;HFFDTG;PDB;RS;H;MND;RWGNTW;HTVPM;KKBDC;TDKFMJ;BRM;JCH}
+}
